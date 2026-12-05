@@ -1,0 +1,11 @@
+# Instalare
+
+Ce trebuie instalat înainte de fiecare ședință. Fiecare fișier are pași pentru Windows, macOS și Linux, plus problemele frecvente.
+
+| Ședința | Fișier | Ce instalezi |
+| --- | --- | --- |
+| 1 | [lab-01.md](lab-01.md) | Wireshark, Git, comenzi de rețea, conturi TryHackMe și PortSwigger |
+| 2 | urmează | |
+| 3 | urmează | |
+
+Fișierele pentru ședințele următoare apar aici pe parcurs.
