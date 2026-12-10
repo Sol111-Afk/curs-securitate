@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<title>Login prin GET</title>
+<style>
+  body { font-family: system-ui, sans-serif; background: #f2f4f7; display: flex; justify-content: center; padding-top: 8vh; margin: 0; }
+  .card { background: #fff; width: 340px; padding: 28px; border-radius: 10px; box-shadow: 0 2px 12px rgba(0,0,0,.08); }
+  .banner { background: #fff4d6; border: 1px solid #e8c766; color: #6b5200; font-size: 13px; padding: 10px; border-radius: 6px; margin-bottom: 18px; }
+  h1 { font-size: 20px; margin: 0 0 4px; }
+  .proto { font-size: 13px; color: #555; margin-bottom: 18px; }
+  label { display: block; font-size: 14px; margin: 12px 0 4px; }
+  input { width: 100%; box-sizing: border-box; padding: 9px; font-size: 15px; border: 1px solid #bbb; border-radius: 6px; }
+  button { margin-top: 18px; width: 100%; padding: 10px; font-size: 15px; border: 0; border-radius: 6px; background: #2457c5; color: #fff; cursor: pointer; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="banner">Pagină de laborator. Folosește doar datele de test: <b>rares</b> / <b>parola123</b>. Nu introduce niciodată o parolă reală.</div>
+  <h1>Autentificare</h1>
+  <div class="proto">Trimite datele prin <b>HTTP</b>, metoda <b>GET</b>.</div>
+  <form method="GET" action="http://httpbin.org/get">
+    <label for="u">Utilizator</label>
+    <input id="u" name="username" value="rares">
+    <label for="p">Parolă</label>
+    <input id="p" name="password" type="password" value="parola123">
+    <button type="submit">Intră în cont</button>
+  </form>
+</div>
+</body>
+</html>
