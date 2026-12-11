@@ -48,6 +48,8 @@ Notează răspunsurile în jurnal (`jurnal/02.md`).
 4. Selectează pachetul și desfă, în panoul din mijloc, **HTML Form URL Encoded**.
 5. Click dreapta pe pachet > **Follow > HTTP Stream**.
 6. Închide fereastra, șterge filtrul și caută parola ca un atacator care nu știe unde e: **Edit > Find Packet** (Ctrl+F), alege **String** și **Packet bytes**, scrie `parola123`, apasă **Find**. Apasă din nou Find ca să găsești următoarea apariție.
+   - Atenție: prima listă din bara de căutare e implicit pe **Packet list**. Acolo nu găsește nimic, trebuie schimbată pe **Packet bytes**.
+   - Altă variantă, în bara de filtre: `frame contains "parola123"` + Enter. Îți arată toate pachetele care conțin textul.
 
 Întrebări:
 
@@ -64,7 +66,7 @@ Notează răspunsurile în jurnal (`jurnal/02.md`).
 2. Deschide `lectii/02-fisiere/login-https.html` și apasă **Intră în cont**.
 3. Filtrul: `tls.handshake.extensions_server_name contains "httpbin"`.
 4. Click dreapta pe `Client Hello` > **Follow > TCP Stream**.
-5. Caută din nou `parola123` cu Ctrl+F, ca la Partea 2.
+5. Caută din nou `parola123`: cu Ctrl+F, ca la Partea 2, sau cu filtrul `frame contains "parola123"`.
 
 Întrebări:
 
