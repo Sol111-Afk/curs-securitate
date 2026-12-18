@@ -4,6 +4,13 @@
 
 De la ședința asta lucrezi într-un **Kali Linux**, un sistem de operare făcut pentru securitate, care rulează ca **mașină virtuală** (VM) în **VirtualBox**. Adică un calculator simulat, în interiorul laptopului tău. Ce faci în el nu atinge Windows-ul tău.
 
+## Video, dacă preferi să vezi pașii
+
+- [How to Install Kali Linux 2026 on VirtualBox (Techy Druid)](https://www.youtube.com/watch?v=3v1zsAMTz5Q): Windows, imaginea gata făcută a Kali, setarea RAM-ului. Urmează aceiași pași ca ghidul de mai jos.
+- [Install Kali Linux in VirtualBox, 2026 Step-by-Step + Fixes (Cybersecurity Red Team)](https://www.youtube.com/watch?v=uut_Yf_KqhI): aceeași instalare, plus rezolvarea erorilor frecvente.
+
+Videoclipurile sunt în engleză și pot avea altă versiune de Kali sau VirtualBox decât cea pe care o descarci tu: e normal. Dacă video-ul și ghidul spun lucruri diferite, urmezi ghidul. Pasul 5 (Docker) și Pasul 6 (ținta) nu apar în video: le faci din ghid.
+
 ## Ce îți trebuie
 
 | Ce | Cât |
