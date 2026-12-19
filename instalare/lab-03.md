@@ -69,7 +69,7 @@ Apoi `sudo usermod -aG vboxusers $USER` și repornești.
    - **Windows:** click dreapta > **7-Zip** > **Extract Here** (Extrage aici). Durează câteva minute și rezultă un folder `kali-linux-...-virtualbox-amd64`.
    - **macOS, Linux:** `7z x kali-linux-*.7z` (pe macOS: `brew install sevenzip`; pe Linux, pachetul `7zip` sau `p7zip`).
 2. Mută folderul unde vrei să stea definitiv (de exemplu `Documente\VM`). Nu-l lăsa în Descărcări, ca să nu-l ștergi din greșeală.
-3. În VirtualBox: **Machine** > **Add** (Mașină > Adaugă), intri în folder și alegi fișierul **`.vbox`**. Kali apare în lista din stânga ([pașii oficiali](https://www.kali.org/docs/virtualization/import-premade-virtualbox/)).
+3. În VirtualBox: **Machine** > **Add** (în versiunile noi butonul se numește **Open**), intri în folder și alegi fișierul **`.vbox`**. Kali apare în lista din stânga ([pașii oficiali](https://www.kali.org/docs/virtualization/import-premade-virtualbox/)).
 4. Selectează Kali > **Settings** (Setări) > **System**: la **Base Memory** pune **3072 MB** dacă laptopul are 8 GB, sau **4096 MB** dacă are 16 GB. OK.
 5. **Start**. Prima pornire durează 1-2 minute.
 6. Te autentifici cu utilizatorul **`kali`** și parola **`kali`** ([documentația Kali](https://www.kali.org/docs/introduction/default-credentials/)).
@@ -132,6 +132,8 @@ Trebuie să apară la final `Loaded image: lab03-tinta:latest`. **Nu o porni în
 | Kali merge foarte încet, apare o **broască țestoasă verde** jos în fereastra VM-ului | Windows folosește Hyper-V (de exemplu pentru WSL2 sau pentru „Memory Integrity”), iar VirtualBox rulează peste el | Pentru laborator merge și așa, doar mai încet. Nu dezactiva setări de securitate din Windows fără să întrebi. Spune-i instructorului ([explicația Microsoft](https://learn.microsoft.com/en-us/troubleshoot/windows-client/application-management/virtualization-apps-not-work-with-hyper-v)) |
 | „Microsoft Visual C++ 2019 Redistributable ... needs to be installed first” | lipsește o componentă Microsoft | https://aka.ms/vs/17/release/vc_redist.x64.exe, apoi din nou installerul VirtualBox |
 | La **Add** nu găsești fișierul `.vbox` | nu ai dezarhivat, sau cauți în arhivă | Dezarhivează întâi cu 7-Zip. `.vbox` e în folderul nou creat |
+| „Could not open the medium ... `AppData\Local\Temp` ... VERR_FILE_NOT_FOUND” | ai deschis `.vbox` direct din arhivă, iar Windows a șters fișierele temporare | Click dreapta pe VM > **Remove** > **Remove only**. Dezarhivezi cu **Extract**, apoi adaugi `.vbox` din folderul dezarhivat |
+| „Cannot register the hard disk ... UUID already exists” | VirtualBox ține minte discul vechi | În secțiunea **Media** din VirtualBox, selectezi discul `.vdi` inaccesibil > **Remove**, apoi adaugi din nou `.vbox` |
 | 7-Zip spune „Data error” sau „Unexpected end of archive” | descărcarea s-a întrerupt | Descarcă din nou fișierul Kali |
 | „Not enough memory” sau laptopul se blochează când pornește Kali | i-ai dat prea mult RAM | Settings > System > Base Memory: **2048 MB** |
 | „Failed to open a session for the virtual machine” | diverse | Repornești laptopul și încerci din nou. Dacă rămâne, trimite instructorului mesajul complet (butonul **Details**) |
